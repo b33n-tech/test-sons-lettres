@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alphabet Français</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#f5f7fa,#dfe9f3);
+    font-family:Arial, sans-serif;
+}
+
+#aButton{
+    width:240px;
+    height:240px;
+    border:none;
+    border-radius:50%;
+    background:#ff4b4b;
+    color:white;
+    font-size:140px;
+    font-weight:bold;
+    cursor:pointer;
+    box-shadow:0 12px 30px rgba(0,0,0,0.25);
+    transition:all 0.15s ease;
+}
+
+#aButton:hover{
+    transform:scale(1.05);
+    background:#ff2b2b;
+}
+
+#aButton:active{
+    transform:scale(0.97);
+}
+</style>
+</head>
+
+<body>
+
+<button id="aButton">A</button>
+
+<audio id="audioA" preload="auto">
+    <source src="lettre-a.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const btn = document.getElementById("aButton");
+const audio = document.getElementById("audioA");
+
+btn.addEventListener("click", () => {
+    audio.currentTime = 0;
+    audio.play();
+});
+</script>
+
+</body>
+</html>
